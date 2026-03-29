@@ -1,0 +1,31 @@
+Gene_Name,Gene_ID,Motif,Disease_Name,Danger_Threshold
+HTT,3064,CAG,Huntington disease,36
+DMPK,1760,CTG,Myotonic dystrophy type 1 (DM1),50
+FMR1,2332,CGG,Fragile X syndrome,200
+FRDA,2395,GAA,Friedreich ataxia,66
+ZNF9,7555,CCTG,Myotonic dystrophy (DM2),75
+C9orf72,203228,GGGGCC,Amyotrophic lateral sclerosis / Frontotemporal dementia,30
+AR,367,CAG,Spinal and bulbar muscular atrophy (Kennedy disease),38
+ATN1,1822,CAG,Dentatorubral–pallidoluysian atrophy (DRPLA),49
+ATXN1,6310,CAG,Spinocerebellar ataxia type 1 (SCA1),39
+ATXN2,6311,CAG,Spinocerebellar ataxia type 2 (SCA2),33
+ATXN3,4287,CAG,Spinocerebellar ataxia type 3 (Machado–Joseph disease),60
+CACNA1A,773,CAG,Spinocerebellar ataxia type 6 (SCA6),20
+ATXN7,6314,CAG,Spinocerebellar ataxia type 7 (SCA7),34
+ATXN10,25814,ATTCT,Spinocerebellar ataxia type 10 (SCA10),280
+TBP,6908,CAG/CAA,Spinocerebellar ataxia type 17 (SCA17),43
+BEAN1,146227,TGGAA,Spinocerebellar ataxia type 31 (SCA31),500
+NOP56,10528,GGCCTG,Spinocerebellar ataxia type 36 (SCA36),650
+DAB1,1600,ATTTC,Spinocerebellar ataxia type 37 (SCA37),31
+CSTB,1476,CCCCGCCCCGCG,Unverricht–Lundborg disease (EPM1),30
+AFF2,2334,CCG,FRAXE intellectual disability,200
+PABPN1,8106,GCN,Oculopharyngeal muscular dystrophy (OPMD),12
+RFC1,5981,AAGGG,CANVAS / late-onset ataxia-neuropathy,400
+
+
+
+
+
+
+
+
